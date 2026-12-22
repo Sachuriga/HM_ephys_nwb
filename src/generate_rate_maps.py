@@ -193,7 +193,7 @@ if __name__ == "__main__":
         pos_df.loc[group.index, 'dt'] = dt
 
     # --- 4. Load Nodes for Overlay ---
-    node_file_path = Path("src/tools/node_list_new.csv")
+    node_file_path = Path(__file__).resolve().parent / "tools" / "node_list_new.csv"
     nodes_data = None
     if node_file_path.exists():
         nodes_df = pd.read_csv(node_file_path, header=None, names=["id", "x", "y"])

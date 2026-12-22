@@ -10,7 +10,7 @@ Python with `numpy`, `pandas`, `scipy`, `matplotlib`, `networkx`, `pynwb`, `open
 
 ## Scripts
 
-Run these from the `src` folder, except where noted.
+The examples below are run from the `src` folder.
 
 ### Spike sorting
 
@@ -38,9 +38,7 @@ and an optional `*RecordingMeta.xlsx` file. Saves `<log name>_analysis_final.pdf
 python generate_rate_maps.py -o /path/to/logs -n sorting.nwb -out neuron_trial_pdfs
 ```
 
-Saves the rate maps of each unit as PDF. To draw the maze nodes on top, run it from the
-repository root as `python src/generate_rate_maps.py ...`, because it looks for
-`src/tools/node_list_new.csv`.
+Saves the rate maps of each unit as PDF, with the maze nodes drawn on top.
 
 ### Unit overviews
 
