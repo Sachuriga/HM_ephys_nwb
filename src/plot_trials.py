@@ -388,7 +388,7 @@ if __name__ == "__main__":
     SMOOTH_SAMPLES_50 = max(1, int(round(5.0 * FS))) 
 
     # --- Load Node List and Build Graph ---
-    node_file_path = Path("tools/node_list_new.csv")
+    node_file_path = Path(__file__).resolve().parent / "tools" / "node_list_new.csv"
     nodes_data = None
     maze_graph = None
 
