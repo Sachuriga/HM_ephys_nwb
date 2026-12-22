@@ -7,7 +7,7 @@ Created on Mon Mar  8 16:37:54 2021
 
 import networkx as nx
 from matplotlib import pyplot as plt
-from utils import mask
+import mask
 import csv
 
 from tkinter import Tk, filedialog, Label
